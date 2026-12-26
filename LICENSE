@@ -1,0 +1,32 @@
+
+BluemchenCsound - Licensing Overview
+
+This repository contains files distributed under different open-source licenses.
+The license that applies to each file is stated in the file's own header (SPDX-License-Identifier).
+The full text of each license is provided in the LICENSES/directory.
+
+File                                  License            Notes
+------------------------------------  -----------------  ---------------------------
+BluemchenCsound/bluemchen_csound.h    CC0-1.0            Original work
+BluemchenCsound/bluemchen_csound.cpp  LGPL-2.1-or-later  Derived from Csound
+                                                         (daisy_pod_midi.cpp)
+BluemchenCsound/Makefile              LGPL-2.1-or-later  Derived from Csound
+                                                         (DaisyPodSynth/Makefile)
+BluemchenCsound/daisy_bluemchen.cpp   MIT                Derived from libDaisy
+BluemchenCsound/daisy_bluemchen.h     MIT                (daisy_patch.cpp / .h) and
+                                                         kxmx_bluemchen
+                                                         (kxmx_bluemchen.cpp / .h)
+
+License texts:
+  LICENSES/CC0-1.0.txt
+  LICENSES/LGPL-2.1-or-later.txt
+  LICENSES/MIT.txt
+
+Third-party components retain their original licenses andcopyright notices:
+  - Csound:    LGPL-2.1-or-later, Copyright (c) 1991-2024 The Csound Developers
+               https://github.com/csound/csound
+  - libDaisy:  MIT, Copyright (c) 2019 Electrosmith
+               https://github.com/daisyaudio/libDaisy
+  - kxmx_bluemchen:
+               MIT, Copyright (c) 2020 recursinging
+               https://github.com/recursinging/kxmx_bluemchen
